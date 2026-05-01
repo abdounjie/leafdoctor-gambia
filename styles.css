@@ -1,0 +1,123 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f9f6;
+  color: #1e1e1e;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #006241;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 2.4em;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.tagline {
+  font-size: 1.15em;
+  color: #e0f2e6;
+  font-weight: 400;
+}
+
+/* Main Layout */
+main {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Upload & Diagnosis Cards */
+.upload-card,
+.diagnosis-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  padding: 28px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 1.4em;
+  color: #006241;
+  margin-bottom: 16px;
+}
+
+/* File Input */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="file"] {
+  padding: 12px;
+  border: 1px dashed #aaa;
+  border-radius: 8px;
+  background-color: #fafafa;
+  font-size: 0.95em;
+  margin-bottom: 18px;
+}
+
+/* Button Style */
+button {
+  background-color: #f9a825;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #f4b400;
+}
+
+/* Language Selector */
+.lang-label {
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #006241;
+}
+
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95em;
+}
+
+/* Result Text */
+#diagnosis-text {
+  font-size: 1.1em;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 0.95em;
+  color: #555;
+}

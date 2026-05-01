@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaf Doctor Gambia</title>
+
+  <!-- PWA Setup -->
+  <meta name="theme-color" content="#28a745" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon-192.png" />
+
+  <!-- Fonts & Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <img src="icon-192.png" alt="Leaf Doctor Logo" class="logo" />
+    <h1>Leaf Doctor Gambia</h1>
+    <p class="tagline">Diagnose plant diseases using AI — offline, fast, and accessible for every farmer</p>
+  </header>
+
+  <main>
+    <section class="upload-card">
+      <h2>🩺 Scan Your Leaf</h2>
+      <form id="upload-form">
+        <input
+          type="file"
+          id="imageUpload"
+          accept="image/*"
+          capture="environment"
+          aria-label="Upload a photo of a plant leaf"
+        />
+
+        <label for="symptomText">Or describe the leaf problem:</label>
+        <textarea
+          id="symptomText"
+          name="symptomText"
+          rows="3"
+          placeholder="e.g., Yellow spots and curling edges"
+        ></textarea>
+
+        <button type="submit">Analyze Leaf</button>
+      </form>
+
+      <label for="langSelect" class="lang-label">Language:</label>
+      <select id="langSelect">
+        <option value="en-US">English</option>
+        <option value="wo-SN">Wolof</option>
+        <option value="man-GM">Mandinka</option>
+      </select>
+    </section>
+
+    <section id="result" class="diagnosis-card">
+      <h2>Diagnosis</h2>
+      <p id="diagnosis-text">No analysis yet. Upload a leaf photo or describe symptoms to get started.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Created by <strong>Abdoulie Njie</strong>, a Grade 11 Science student at
+      <strong>Mansa Colley Bojang Senior Secondary School</strong>, for the Science and Innovation Day 🌿🇬🇲
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
